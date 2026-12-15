@@ -6,7 +6,7 @@ I'm a Staff Engineer at [Starburst](https://www.starburst.io/), building agent p
 
 I'm actively working on these projects:
 * [mini-brain-toolkit](https://github.com/robfromboulder/mini-brain-toolkit): long-term project memory for AI coding agents, as a skill for Claude Code, Codex and OpenCode
-* [Virtual views](https://github.com/robfromboulder/virtual-view-manifesto): SQL views as data contracts for apps and agents, with [viewzoo](https://github.com/robfromboulder/viewzoo) and [viewmapper](https://github.com/robfromboulder/viewmapper)
+* [virtual-view-manifesto](https://github.com/robfromboulder/virtual-view-manifesto): SQL views as data contracts for apps and agents, with [viewzoo](https://github.com/robfromboulder/viewzoo) and [viewmapper](https://github.com/robfromboulder/viewmapper)
 * Articles on long-term memory for agents: coming January 2027
 
 ## My conference and podcast appearances
