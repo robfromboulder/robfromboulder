@@ -2,7 +2,7 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=4E9CFF&width=500&lines=%F0%9F%94%AD+Technical+leader+and+mentor;%F0%9F%A4%96+Principal+engineer+(full-stack);%F0%9F%93%A3+Conference+and+podcast+speaker;%F0%9F%A5%81+Enthusiastically+bad+drummer)](https://git.io/typing-svg)
 
 ## What I'm working on
-I'm a Staff engineer at [Starburst](https://www.starburst.io/), building agent platforms and AI features on top of Starburst Enterprise and Galaxy, and researching long-term project memory systems for agents.
+I'm a Staff Engineer at [Starburst](https://www.starburst.io/), building agent platforms and AI features on top of Starburst Enterprise and Galaxy, and researching long-term project memory systems for agents.
 
 I'm actively working on these projects:
 * [mini-brain-toolkit](https://github.com/robfromboulder/mini-brain-toolkit): long-term project memory for AI coding agents, as a skill for Claude Code, Codex and OpenCode
